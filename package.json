@@ -19,10 +19,10 @@
     "web-vitals": "^3.1.1"
   },
   "scripts": {
-    "start": "node init && react-scripts start",
+    "start": "react-scripts start",
     "sync:linkedin": "node scripts/sync-linkedin-posts.js",
     "prebuild": "node scripts/sync-linkedin-posts.js",
-    "build": "node init && react-scripts build",
+    "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "predeploy": "yarn build && cp build/index.html build/404.html",
