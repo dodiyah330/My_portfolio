@@ -43,7 +43,7 @@ async function main() {
     const code = fs.readFileSync(filePath, "utf-8");
     const prompt = `You are a senior code reviewer. Review the following code for bugs, optimizations, and clarity. Respond in GitHub markdown: \n\n${code}`;
 
-    const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY || "AIzaSyB8arsLNyL-r9qd9vs4TX4RGNqnVkn5amA");
+    const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
     const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
 
     console.log('Starting code review...');
